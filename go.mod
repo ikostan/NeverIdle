@@ -1,13 +1,13 @@
 module github.com/layou233/neveridle
 
-go 1.19
+go 1.24.0
 
 require (
 	github.com/shirou/gopsutil/v3 v3.23.3
 	github.com/showwin/speedtest-go v1.6.0
 	go.einride.tech/pid v0.1.0
-	golang.org/x/crypto v0.7.0
-	golang.org/x/sys v0.6.0
+	golang.org/x/crypto v0.45.0
+	golang.org/x/sys v0.38.0
 )
 
 require (
